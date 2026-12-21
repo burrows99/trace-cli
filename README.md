@@ -1,6 +1,6 @@
 # trace-cli
 
-![license MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-lightgrey.svg)](LICENSE)
 ![node >=18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)
 
 Execution tracer & analyzer. Point it at a running program, give it breakpoints + a trigger → **one JSON envelope**: every hit in order (call stack, locals, watched expressions, timing), identical shape across Node and Chrome. Static analysis (call graph, deps, complexity, symbols) emits the same envelope without running anything.
